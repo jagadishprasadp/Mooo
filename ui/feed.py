@@ -305,7 +305,7 @@ def _render_image_note(path, note: dict) -> None:
         '<div class="open-note-image">'
         f'<img src="data:{media_type};base64,{content}" alt="A memory with Mooo">'
         '<div class="open-note-overlay">'
-        f'<div class="open-note-message">{escape(note["body"])}</div>'
+        f'<div class="open-note-message" role="region" aria-label="Note text" tabindex="0">{escape(note["body"])}</div>'
         f'<div class="open-note-author">- {escape(author)}</div>'
         "</div></div>",
         unsafe_allow_html=True,
